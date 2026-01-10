@@ -1,16 +1,27 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Diego Crepaldi Marcelino — Portfólio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+
+  <div id="image-modal" class="image-modal">
+    <span class="modal-close" aria-label="Fechar">×</span>
+    <img class="modal-img" alt="Visualização ampliada">
+  </div>
+
+
   <!-- Loader otimizado -->
   <div id="loader" class="loader" role="status" aria-busy="true">
     <div class="loader-inner" aria-hidden="true">
-      <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
+      <div class="dot"></div>
     </div>
   </div>
 
@@ -33,7 +44,7 @@
   </header>
 
   <main>
-    <!-- HERO / HOME -->
+    <!-- HOME -->
     <section id="home" class="hero" aria-labelledby="home-title">
       <div class="hero-left">
         <h2 id="home-title" class="greeting">Olá — eu sou</h2>
@@ -47,20 +58,24 @@
 
         <!-- Social icons com imagens PNG/SVG baixadas -->
         <div class="socials" aria-label="Redes sociais">
-          <a href="https://www.linkedin.com/in/diegocrepaldimarcelino/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Diego">
+          <a href="https://www.linkedin.com/in/diegocrepaldimarcelino/" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn de Diego">
             <img src="img/linkedin.svg" alt="" width="20" height="20" loading="lazy">
           </a>
-          <a href="https://www.instagram.com/dmarcelino89/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Diego">
+          <a href="https://www.instagram.com/dmarcelino89/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram de Diego">
             <img src="img/instagram.svg" alt="" width="20" height="20" loading="lazy">
           </a>
-          <a href="https://github.com/dmarcelino1989" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Diego">
+          <a href="https://github.com/dmarcelino1989" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub de Diego">
             <img src="img/github.svg" alt="" width="20" height="20" loading="lazy">
           </a>
         </div>
       </div>
       <div class="hero-right">
         <div class="profile-photo">
-          <img src="img/Foto_Perfil.jpg" alt="Foto de perfil de Diego Crepaldi Marcelino" loading="lazy" width="400" height="400">
+          <img src="img/Foto_Perfil.jpg" alt="Foto de perfil de Diego Crepaldi Marcelino" loading="lazy" width="400"
+            height="400">
         </div>
       </div>
 
@@ -73,7 +88,10 @@
         <div>
           <blockquote class="quote">“Buscando sempre a melhor versão do meu trabalho — e de mim mesmo.”</blockquote>
 
-          <p id="about-desc">Profissional graduado em TI, com uma trajetória de 10 anos de experiência em logística/transporte, gestão e criação de indicadores. Conhecimento em otimização de processos, redução de custos e melhoria da eficiência operacional. Orientado para resultados, com excelente liderança e trabalho em equipe.</p>
+          <p id="about-desc">Profissional graduado em TI, com uma trajetória de 10 anos de experiência em
+            logística/transporte, gestão e criação de indicadores. Conhecimento em otimização de processos, redução de
+            custos e melhoria da eficiência operacional. Orientado para resultados, com excelente liderança e trabalho
+            em equipe.</p>
 
           <h3 class="hobbies-title">Meus Hobbies</h3>
 
@@ -82,9 +100,9 @@
             <span>Musculação</span>
             <span>Viajar</span>
             <span>Assistir Seriados e Filmes</span>
+          </div>
         </div>
-      </div>
-        
+
         <div class="about-meta">
           <dl>
             <dt data-i18n="about_course">Curso:</dt>
@@ -123,8 +141,8 @@
           <h3>Analista de Logística</h3>
           <span class="company">Fernandez Indústria de Papel S/A • 02/2024 – Atual</span>
           <ul role="list">
-            <li>Análise estratégica de custos de transporte (fretes, rotas e pedágios).</li>
-            <li>Fechamento quinzenal de fretes de transportadores agregados.</li>
+            <li>Gerenciamento e criação dos indicadores logísticos (fretes, canhotos, faturamento) </li>
+            <li>Gestão no controle de retorno de canhotos</li>
             <li>Análise e conciliação de CTes para fechamento fiscal e financeiro.</li>
           </ul>
         </article>
@@ -184,32 +202,82 @@
     <section id="portfolio" class="portfolio-section">
       <h2 class="section-title">Portfólio</h2>
       <div class="portfolio-container">
+
+        <article class="portfolio-card portfolio-carousel">
+
+          <div class="carousel">
+            <div class="carousel-track">
+              <img src="img/dash-01.png" alt="Dashboard Frete - Visão Geral" class="zoomable">
+              <img src="img/dash-02.png" alt="Dashboard Pedágio" class="zoomable">
+              <img src="img/dash-03.png" alt="Dashboard Aderência" class="zoomable">
+              <img src="img/dash-04.png" alt="Dashboard Comparativo" class="zoomable">
+            </div>
+
+            <button class="carousel-btn prev" aria-label="Imagem anterior">‹</button>
+            <button class="carousel-btn next" aria-label="Próxima imagem">›</button>
+          </div>
+
+          <div class="portfolio-info">
+            <h3>Dashboard Logístico – Frete & Pedágio</h3>
+            <p>
+              Projeto de análise e visualização de dados logísticos, com foco em
+              custos de frete, pedágio, aderência operacional e comparativos entre
+              frota agregada e terceiros.
+            </p>
+            <p>
+              Dashboards desenvolvidos para apoio à tomada de decisão e otimização
+              de custos.
+            </p>
+            <span class="tag">Data Analytics • Power BI • Logística</span>
+          </div>
+
+        </article>
+
         <article class="portfolio-card">
-          <img src="img/app-pets.png" alt="Design do App de Adoção de Animais">
+          <img src="img/tela-vba.png" alt="Design do App de Adoção de Animais" class="zoomable">
+          <div class="portfolio-info">
+            <h3>Planilha de Entrada e saida de Veiculos</h3>
+            <p>
+              Planilha automatizada em Excel VBA criada para controle interno de portaria e logística.
+              O sistema registra entradas e saídas de veículos, valida informações críticas,
+              evita erros operacionais e mantém o pátio sempre atualizado.
+              A automação reduz retrabalho, aumenta a eficiência e padroniza o fluxo operacional.
+            </p>
+
+            <span class="tag">Programação • VBA</span>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="img/app-pets.png" alt="Design do App de Adoção de Animais" class="zoomable">
           <div class="portfolio-info">
             <h3>App de Adoção de Animais</h3>
-            <p>UI/UX Design criado para um aplicativo focado na adoção de animais, com fluxo completo de login, cadastro, perfil e listagem.</p>
+            <p>UI/UX Design criado para um aplicativo focado na adoção de animais, com fluxo completo de login,
+              cadastro, perfil e listagem.</p>
             <p>Projeto referente a atividade EXTENSIONISTA da Uninter</p>
             <span class="tag">UI/UX • Mobile</span>
           </div>
         </article>
 
         <article class="portfolio-card">
-          <img src="img/loja-veiculos.png" alt="Design do Website para Loja de Veículos">
+          <img src="img/loja-veiculos.png" alt="Design do Website para Loja de Veículos" class="zoomable">
           <div class="portfolio-info">
             <h3>Website para Loja de Veículos</h3>
-            <p>Layout profissional desenvolvido para uma concessionária, incluindo filtros, catálogo e páginas de detalhes dos veículos.</p>
+            <p>Layout profissional desenvolvido para uma concessionária, incluindo filtros, catálogo e páginas de
+              detalhes dos veículos.</p>
             <span class="tag">UI/UX • Web Design</span>
           </div>
         </article>
 
         <article class="portfolio-card">
-          <img src="img/site-profissional.png" alt="Design do Website Profissional">
+          <img src="img/site-profissional.png" alt="Design do Website Profissional" class="zoomable">
           <div class="portfolio-info">
             <h3>Website Profissional</h3>
-            <p>Design e construção de página institucional para atendimento profissional com foco em consultoria e terapias.</p>
+            <p>Design e construção de página institucional para atendimento profissional com foco em consultoria e
+              terapias.</p>
             <span class="tag">UI/UX • Web Design</span>
-            <a href="https://lucaschinaglia.netlify.app/" target="_blank" rel="noopener noreferrer" class="portfolio-link">Link do site</a>
+            <a href="https://lucaschinaglia.netlify.app/" target="_blank" rel="noopener noreferrer"
+              class="portfolio-link">Link do site</a>
           </div>
         </article>
       </div>
@@ -251,4 +319,6 @@
 
   <script src="script.js" defer></script>
 </body>
+
 </html>
+
