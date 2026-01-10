@@ -101,3 +101,60 @@ if (form) {
   });
 }
 
+document.querySelectorAll('.portfolio-carousel').forEach(carousel => {
+  const track = carousel.querySelector('.carousel-track');
+  const slides = Array.from(track.children);
+  const nextBtn = carousel.querySelector('.next');
+  const prevBtn = carousel.querySelector('.prev');
+
+  let index = 0;
+
+  function updateCarousel() {
+    const width = slides[0].getBoundingClientRect().width;
+    track.style.transform = `translateX(-${index * width}px)`;
+  }
+
+  nextBtn.addEventListener('click', () => {
+    index = (index + 1) % slides.length;
+    updateCarousel();
+  });
+
+  prevBtn.addEventListener('click', () => {
+    index = (index - 1 + slides.length) % slides.length;
+    updateCarousel();
+  });
+
+  window.addEventListener('resize', updateCarousel);
+});
+
+const modal = document.getElementById("image-modal");
+const modalImg = modal.querySelector(".modal-img");
+const closeBtn = modal.querySelector(".modal-close");
+
+// pega TODAS as imagens clicáveis
+document.querySelectorAll(".zoomable").forEach(img => {
+  img.addEventListener("click", () => {
+    modalImg.src = img.src;
+    modal.classList.add("active");
+    document.body.style.overflow = "hidden";
+  });
+});
+
+// fechar ao clicar no X
+closeBtn.addEventListener("click", closeModal);
+
+// fechar ao clicar fora da imagem
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) closeModal();
+});
+
+// ESC fecha o modal
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeModal();
+});
+
+function closeModal() {
+  modal.classList.remove("active");
+  modalImg.src = "";
+  document.body.style.overflow = "";
+}
